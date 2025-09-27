@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <h1>Interactive Quiz</h1>
+        <h3>Challenge yourself and test your knowledge</h3>
+    </header>
+    <div class="container">
+        <h1>knowledge Quiz</h1>
+        <p>Test your knowledge with our interactive quiz! Answer questions across various topics and see how well you
+            score. </p>
+        <div class="inst">
+            <div class="questions">
+                <i class="fa-solid fa-book-open"></i>
+                <p>Questions</p>
+                <h2>10</h2>
+            </div>
+            <div class="difficulty">
+                <i class="fa-solid fa-trophy"></i>
+                <p>Difficulty</p>
+                <h2>Mixed</h2>
+            </div>
+        </div>
+        <div class="rules">
+            <h3>Quiz Rules:</h3>
+            <div class="list">
+                <ul>
+                    <li>Multiple choice questions with 4 options each</li>
+                    <li>No time limit - take your time to think</li>
+                    <li>You can't go back once you've answered</li>
+                    <li>Get instant feedback after each question</li>
+                </ul>
+            </div>
+        </div>
+        <div class="start"><button id="startbtn"><i class="fa-solid fa-circle-play"></i>Start Quiz</button></div>
+    </div>
+    <div class="quiz-info">
+        <p>Question <span id="from">0</span> 0f <span id="to">10</span> </p>
+        <!-- question1 -->
+        <div class="quiz-questions question1">
+            <div class="question">
+                <h2>What is the capital of France?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> London</div>
+                    <div class="option2"><span>B</span> Berlin</div>
+                    <div class="option3"><span>C</span> Paris</div>
+                    <div class="option4"><span>D</span> Madrid</div>
+                </div>
+            </div>
+        </div>
+        <!-- question2 -->
+        <div class="quiz-questions question2">
+            <div class="question">
+                <h2>Which planet is known as the Red Planet?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> Venus</div>
+                    <div class="option2"><span>B</span> Mars</div>
+                    <div class="option3"><span>C</span> Jupiter</div>
+                    <div class="option4"><span>D</span> Saturn</div>
+                </div>
+            </div>
+        </div>
+        <!-- question3 -->
+        <div class="quiz-questions question3">
+            <div class="question">
+                <h2>What is the largest ocean on Earth?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> Atlantic Ocean</div>
+                    <div class="option2"><span>B</span> Indian Ocean</div>
+                    <div class="option3"><span>C</span> Arctic Ocean</div>
+                    <div class="option4"><span>D</span> Pacific Ocean</div>
+                </div>
+            </div>
+        </div>
+        <!-- question4 -->
+        <div class="quiz-questions question4">
+            <div class="question">
+                <h2>Who painted the Mona Lisa?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> Vincent Van Gogh</div>
+                    <div class="option2"><span>B</span> Leonardo da vinci</div>
+                    <div class="option3"><span>C</span> Pablo Picasso</div>
+                    <div class="option4"><span>D</span> Michelangelo</div>
+                </div>
+            </div>
+        </div>
+        <!-- question5 -->
+        <div class="quiz-questions question5">
+            <div class="question">
+                <h2>What is the chemical symbol for gold?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> Go</div>
+                    <div class="option2"><span>B</span> Gd</div>
+                    <div class="option3"><span>C</span> Au</div>
+                    <div class="option4"><span>D</span> Ag</div>
+                </div>
+            </div>
+        </div>
+        <!-- question6 -->
+        <div class="quiz-questions question6">
+            <div class="question">
+                <h2>Which is the smallest country in the world?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> Monaco</div>
+                    <div class="option2"><span>B</span> Vatican City</div>
+                    <div class="option3"><span>C</span> San Marino</div>
+                    <div class="option4"><span>D</span> Liechtenstein</div>
+                </div>
+            </div>
+        </div>
+        <!-- question7 -->
+        <div class="quiz-questions question7">
+            <div class="question">
+                <h2>What year did the Titanic sink?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> 1910</div>
+                    <div class="option2"><span>B</span> 1911</div>
+                    <div class="option3"><span>C</span> 1912</div>
+                    <div class="option4"><span>D</span> 1913</div>
+                </div>
+            </div>
+        </div>
+        <!-- question8 -->
+        <div class="quiz-questions question8">
+            <div class="question">
+                <h2>Which element has the atomic number 1?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> Helium</div>
+                    <div class="option2"><span>B</span> Hydrogen</div>
+                    <div class="option3"><span>C</span> Lithium</div>
+                    <div class="option4"><span>D</span> Carbon</div>
+                </div>
+            </div>
+        </div>
+        <!-- question9 -->
+        <div class="quiz-questions question9">
+            <div class="question">
+                <h2>What is the largest mammal in the world?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> African Elephant</div>
+                    <div class="option2"><span>B</span> Blue Whale</div>
+                    <div class="option3"><span>C</span> Sperm Whale</div>
+                    <div class="option4"><span>D</span> Giraffe</div>
+                </div>
+            </div>
+        </div>
+        <!-- question10-->
+        <div class="quiz-questions question10">
+            <div class="question">
+                <h2>In which year did World War II end?</h2>
+                <div class="options">
+                    <div class="option1"><span>A</span> 1944</div>
+                    <div class="option2"><span>B</span> 1945</div>
+                    <div class="option3"><span>C</span> 1946</div>
+                    <div class="option4"><span>D</span> 1947</div>
+                </div>
+            </div>
+        </div>
+        <button class="continue"><i class="fa-solid fa-arrow-right"></i>Continue</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
